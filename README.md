@@ -1,1 +1,1 @@
-# Sales-Dashboard
+Online sales dashboard dataset for a flower retailer tracking transactions across Roses, Daisies, Orchids, and Sunflowers. Contains order-level data including order type (Retail/Wholesale), customer type (Business/Individual), customer state, product details, quantity, price, discounts, and order totals.
